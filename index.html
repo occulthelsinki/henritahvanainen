@@ -156,7 +156,6 @@
             height: 100%;
             object-fit: cover;
             object-position: 50% 34%;
-            filter: contrast(1.16) saturate(0.68) brightness(0.92);
             display: block;
         }
 
@@ -245,16 +244,16 @@
             flex: 1;
             min-height: 48px;
             padding: 12px 16px;
-            border: 1px solid rgba(232, 226, 213, 0.34);
+            border: 1px solid var(--border-mid);
             border-radius: 2px;
-            background: rgba(232, 226, 213, 0.065);
-            color: #f3eee4;
+            background: var(--bg-surface);
+            color: var(--text-primary);
             font-family: 'Cinzel', Georgia, serif;
             text-transform: uppercase;
             font-size: 12.5px;
             font-weight: 600;
             letter-spacing: 0.15em;
-            box-shadow: inset 0 1px 0 rgba(232, 226, 213, 0.14);
+            box-shadow: inset 0 1px 0 rgba(232, 226, 213, 0.06);
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -263,9 +262,8 @@
             transition: transform 0.16s var(--ease), background-color 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease);
         }
 
-        .btn-save:hover,
         .btn-save:focus-visible {
-            background: rgba(232, 226, 213, 0.13);
+            background: var(--bg-surface-hover);
             border-color: var(--border-hover);
             color: #ffffff;
             outline: none;
@@ -276,7 +274,7 @@
         }
 
         .btn-save svg {
-            color: var(--text-secondary);
+            color: var(--text-muted);
             flex-shrink: 0;
         }
 
@@ -288,7 +286,7 @@
             border-radius: 2px;
             border: 1px solid var(--border-mid);
             background: var(--bg-surface);
-            box-shadow: inset 0 1px 0 rgba(232, 226, 213, 0.08);
+            box-shadow: inset 0 1px 0 rgba(232, 226, 213, 0.06);
             color: var(--text-primary);
             display: inline-flex;
             align-items: center;
@@ -297,7 +295,6 @@
             transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease);
         }
 
-        .btn-qr-trigger:hover,
         .btn-qr-trigger:focus-visible {
             background: var(--bg-surface-hover);
             border-color: var(--border-hover);
@@ -332,7 +329,6 @@
             transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease);
         }
 
-        .btn-secondary:hover,
         .btn-secondary:focus-visible {
             background: var(--bg-surface-hover);
             border-color: var(--border-hover);
@@ -592,28 +588,23 @@
             transition: color 0.2s var(--ease);
         }
 
-        .accordion-trigger:hover,
         .accordion-trigger:focus-visible {
             color: #ffffff;
-            outline: none;
-        }
-
-        .accordion-trigger:focus-visible {
             outline: 1px solid var(--border-hover);
             outline-offset: -1px;
             border-radius: 2px;
         }
 
         .accordion-icon {
-            width: 16px;
-            height: 16px;
+            width: 17px;
+            height: 17px;
             color: var(--text-faint);
             flex-shrink: 0;
             transition: transform 0.25s var(--ease), color 0.2s var(--ease);
         }
 
         .accordion-trigger[aria-expanded="true"] {
-            color: #ffffff;
+            color: #f3eee4;
         }
 
         .accordion-trigger[aria-expanded="true"] .accordion-icon {
@@ -622,8 +613,9 @@
         }
 
         .accordion-panel {
-            padding: 2px 2px 18px;
+            padding: 4px 2px 18px;
             text-align: left;
+            font-family: 'IM Fell English', Georgia, serif;
             font-size: 16px;
             line-height: 1.65;
             color: var(--text-secondary);
@@ -651,16 +643,15 @@
         .stats-grid {
             display: flex;
             flex-direction: column;
-            gap: 0;
         }
 
         .stat-row {
             display: flex;
-            align-items: baseline;
             justify-content: space-between;
+            align-items: baseline;
             gap: 16px;
+            padding: 9px 0;
             border-bottom: 1px solid var(--border-subtle);
-            padding: 8px 0;
         }
 
         .stat-row:first-child {
@@ -687,25 +678,18 @@
             font-size: 15.5px;
             color: var(--text-primary);
             text-align: right;
-            line-height: 1.4;
-        }
-
-        .muted-note {
-            font-size: 15px;
-            color: var(--text-muted);
         }
 
         .strong-lead {
             color: #f3eee4;
         }
 
-        /* 7. Monochrome Social Row */
+        /* 7. Monochrome Social Icon Row */
         .social-row {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 10px;
-            padding-top: 2px;
+            padding-top: 4px;
         }
 
         .social-btn {
@@ -722,25 +706,22 @@
             transition: background-color 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease);
         }
 
-        .social-btn:hover,
         .social-btn:focus-visible {
-            background: var(--text-primary);
-            border-color: var(--text-primary);
-            color: #050506;
+            background: var(--bg-surface-hover);
+            border-color: var(--border-hover);
+            color: #ffffff;
             outline: none;
         }
 
         .social-btn svg {
             width: 17px;
             height: 17px;
-            display: block;
-            flex-shrink: 0;
         }
 
         /* 8. Card Footer */
         .card-footer {
             border-top: 1px solid var(--border-subtle);
-            padding-top: 14px;
+            padding-top: 16px;
             text-align: center;
             display: flex;
             flex-direction: column;
@@ -755,7 +736,7 @@
             justify-content: center;
             gap: 10px;
             font-family: 'IM Fell English', Georgia, serif;
-            font-size: 14.5px;
+            font-size: 15px;
         }
 
         .footer-links a {
@@ -764,9 +745,8 @@
             transition: color 0.2s var(--ease);
         }
 
-        .footer-links a:hover,
         .footer-links a:focus-visible {
-            color: #ffffff;
+            color: var(--text-primary);
             outline: none;
         }
 
@@ -774,7 +754,8 @@
             font-family: 'Cinzel', Georgia, serif;
             font-variant-numeric: tabular-nums;
             font-size: 10.5px;
-            letter-spacing: 0.1em;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
             color: var(--text-faint);
         }
 
@@ -803,20 +784,20 @@
 
         .modal-card {
             width: 100%;
-            max-width: 350px;
+            max-width: 340px;
             border-radius: 2px;
             background: #0d0d0f;
             border: 1px solid var(--border-mid);
-            box-shadow: 0 28px 80px rgba(0, 0, 0, 0.92);
-            padding: 24px;
+            box-shadow: 0 28px 90px rgba(0, 0, 0, 0.94);
+            padding: 24px 22px 22px;
             text-align: center;
             position: relative;
         }
 
         .modal-close {
             position: absolute;
-            top: 14px;
-            right: 14px;
+            top: 12px;
+            right: 12px;
             width: 34px;
             height: 34px;
             border-radius: 2px;
@@ -832,7 +813,6 @@
             transition: background-color 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease);
         }
 
-        .modal-close:hover,
         .modal-close:focus-visible {
             background: var(--bg-surface-hover);
             border-color: var(--border-hover);
@@ -844,9 +824,9 @@
             margin: 2px 0 4px;
             font-family: 'Cinzel', Georgia, serif;
             text-transform: uppercase;
-            font-size: 16.5px;
+            font-size: 16px;
             font-weight: 600;
-            letter-spacing: 0.1em;
+            letter-spacing: 0.12em;
             color: #f3eee4;
         }
 
@@ -863,7 +843,7 @@
             margin: 0 auto 16px;
             padding: 14px;
             border-radius: 2px;
-            background: #ffffff;
+            background: #f3eee4;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -879,10 +859,11 @@
         .modal-url {
             font-family: 'Cinzel', Georgia, serif;
             font-variant-numeric: tabular-nums;
-            font-size: 12px;
+            font-size: 11px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
             color: var(--text-secondary);
             margin: 0 0 14px;
-            letter-spacing: 0.08em;
         }
 
         .modal-copy-btn {
@@ -897,15 +878,15 @@
             text-transform: uppercase;
             font-size: 11.5px;
             font-weight: 600;
-            letter-spacing: 0.15em;
+            letter-spacing: 0.14em;
             cursor: pointer;
-            transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease);
+            transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease);
         }
 
-        .modal-copy-btn:hover,
         .modal-copy-btn:focus-visible {
             background: var(--bg-surface-hover);
             border-color: var(--border-hover);
+            color: #ffffff;
             outline: none;
         }
 
@@ -918,16 +899,16 @@
             opacity: 0;
             pointer-events: none;
             z-index: 150;
-            background: var(--text-primary);
+            background: #e8e2d5;
             color: #050506;
             font-family: 'Cinzel', Georgia, serif;
             text-transform: uppercase;
-            font-size: 11.5px;
+            font-size: 11px;
             font-weight: 600;
             letter-spacing: 0.14em;
-            padding: 10px 20px;
+            padding: 9px 18px;
             border-radius: 2px;
-            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.7);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.7);
             white-space: nowrap;
             transition: opacity 0.2s var(--ease), transform 0.2s var(--ease);
         }
@@ -941,7 +922,24 @@
             display: none !important;
         }
 
-        /* Desktop Typography & Breathing Room Scaling */
+        @media (hover: hover) {
+            .btn-save:hover,
+            .btn-qr-trigger:hover,
+            .btn-secondary:hover,
+            .social-btn:hover,
+            .modal-close:hover,
+            .modal-copy-btn:hover {
+                background: var(--bg-surface-hover);
+                border-color: var(--border-hover);
+                color: #ffffff;
+            }
+            .accordion-trigger:hover,
+            .footer-links a:hover {
+                color: #ffffff;
+            }
+        }
+
+        /* Desktop Scale & Breathing Room */
         @media (min-width: 640px) {
             body {
                 padding: 44px 20px;
@@ -951,8 +949,11 @@
                 max-width: 490px;
             }
             .card-body {
-                padding: 28px;
+                padding: 26px 28px;
                 gap: 22px;
+            }
+            .poster-title-overlay {
+                padding: 36px 28px 28px;
             }
             .identity-name {
                 font-size: 30px;
@@ -961,40 +962,35 @@
                 font-size: 12px;
             }
             .btn-save {
-                min-height: 52px;
-                font-size: 13.5px;
+                min-height: 50px;
+                font-size: 13px;
             }
             .btn-qr-trigger {
-                width: 52px;
-                min-height: 52px;
+                width: 50px;
+                min-height: 50px;
             }
             .btn-secondary {
                 min-height: 46px;
-                font-size: 12.5px;
+                font-size: 12px;
             }
             .contact-value {
-                font-size: 17px;
+                font-size: 16.5px;
             }
             .contact-value.tabular {
-                font-size: 15.5px;
-            }
-            .contact-copy-label {
-                font-size: 11.5px;
+                font-size: 14.5px;
             }
             .link-tile {
                 padding: 15px 16px;
             }
             .link-tile-title {
-                font-size: 13px;
+                font-size: 12.5px;
             }
             .link-tile-sub {
                 font-size: 15.5px;
             }
-            .accordion-label {
-                font-size: 11.5px;
-            }
             .accordion-trigger {
-                font-size: 18.5px;
+                font-size: 18px;
+                padding: 13px 2px;
             }
             .accordion-panel,
             .bio-block {
@@ -1006,22 +1002,13 @@
             .stat-val {
                 font-size: 16.5px;
             }
-            .muted-note {
-                font-size: 16px;
-            }
             .social-btn {
-                width: 48px;
-                height: 48px;
+                width: 46px;
+                height: 46px;
             }
             .social-btn svg {
-                width: 19px;
-                height: 19px;
-            }
-            .footer-links {
-                font-size: 15.5px;
-            }
-            .footer-meta {
-                font-size: 11.5px;
+                width: 18px;
+                height: 18px;
             }
         }
 
@@ -1798,16 +1785,18 @@
             if (!modal) return;
             renderQrCode();
             modal.removeAttribute("hidden");
-            var closeBtn = document.getElementById("qr-close-btn");
-            if (closeBtn) closeBtn.focus();
         }
 
-        function closeQrModal() {
+        function closeQrModal(restoreFocus) {
             var modal = document.getElementById("qr-modal");
             if (!modal) return;
             modal.setAttribute("hidden", "");
             var openBtn = document.getElementById("qr-open-btn");
-            if (openBtn) openBtn.focus();
+            if (restoreFocus && openBtn) {
+                openBtn.focus();
+            } else if (document.activeElement && typeof document.activeElement.blur === "function") {
+                document.activeElement.blur();
+            }
         }
 
         /**
@@ -1830,6 +1819,9 @@
                 } else {
                     btn.setAttribute("aria-expanded", "false");
                     panel.setAttribute("hidden", "");
+                    if (isTarget && isCurrentlyOpen) {
+                        btn.blur();
+                    }
                 }
             }
         }
@@ -1838,7 +1830,7 @@
         document.addEventListener("keydown", function (event) {
             var modal = document.getElementById("qr-modal");
             if (event.key === "Escape" && modal && !modal.hasAttribute("hidden")) {
-                closeQrModal();
+                closeQrModal(true);
                 return;
             }
 
